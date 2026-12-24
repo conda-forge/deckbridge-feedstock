@@ -1,12 +1,12 @@
-{% set version = "0.4.0" %}
+{% set version = "0.5.0" %}
 
 package:
   name: deckbridge
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/d/deckbridge/deckbridge-{{ version }}.tar.gz
-  sha256: 6404ed7e8fbc786472f0b075ca5b517717160c824df6ce5c672dc4a791c9d8b9
+  url: https://files.pythonhosted.org/packages/source/d/deckbridge/deckbridge-{{ version }}.tar.gz
+  sha256: 7d2e0fc8e37e53d4e1505c18db7bbe9a74ca62debbba1a1fa9834768fc19cc55
 
 build:
   noarch: python
